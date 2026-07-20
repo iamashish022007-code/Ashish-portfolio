@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ashish Kumar — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<svg id="cursor-arrow" width="26" height="26" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M4 2L22 13L13 15L10 23L4 2Z" fill="#FF5E2C" stroke="#ffffff" stroke-width="1" stroke-linejoin="round"/>
+</svg>
+<div id="cursor-ring"></div>
+<div id="cursor-dot"></div>
+
+<header>
+  <nav>
+    <div class="logo"><span class="logo-dot"></span>Ashish K.</div>
+    <div class="nav-links">
+      <a href="#about" class="hover-target">About</a>
+      <a href="#skills" class="hover-target">Skills</a>
+      <a href="#projects" class="hover-target">Projects</a>
+      <a href="#certificates" class="hover-target">Certificates</a>
+    </div>
+    <a href="#contact" class="nav-cta hover-target">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <div class="hello-pill">👋 Hello, I'm open to internships</div>
+      <h1>I'm <span class="accent">Ashish</span>,<br>CS Engineering Student</h1>
+      <p class="hero-sub">
+        Diploma student in Computer Science Engineering at Galgotias University.
+        I build clean, functional software and I'm applying for an internship with
+        the Inamingos Foundation to put that into practice on a real team.
+      </p>
+      <div class="hero-stats">
+        <div class="stars">★★★★★</div>
+        <div class="stat-block"><strong>7.75</strong>CGPA</div>
+        <div class="stat-block"><strong>5</strong>Certifications</div>
+      </div>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary hover-target">Portfolio ↗</a>
+        <a href="#contact" class="btn btn-outline hover-target">Hire me</a>
+      </div>
+      <div class="dot-row">
+        <span style="background:var(--blue)"></span>
+        <span style="background:var(--red)"></span>
+        <span style="background:var(--yellow)"></span>
+        <span style="background:var(--green)"></span>
+      </div>
+    </div>
+
+    <div class="avatar-wrap">
+      <div class="blob"></div>
+      <svg class="scribble scribble-1" viewBox="0 0 60 60" fill="none"><path d="M5 30C15 10 45 10 55 30" stroke="#FF5E2C" stroke-width="3" stroke-linecap="round"/><path d="M45 20L55 30L45 40" stroke="#FF5E2C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <svg class="scribble scribble-2" viewBox="0 0 50 50" fill="none"><circle cx="25" cy="25" r="18" stroke="#FF5E2C" stroke-width="3" stroke-dasharray="4 6"/></svg>
+      <div class="avatar-circle hover-target">
+        <img src="ashish-photo.jpeg" alt="Ashish Kumar">
+      </div>
+      <div class="float-badge fb-1"><span class="fb-dot"></span>Open to Intern</div>
+      <div class="float-badge fb-2"><span class="fb-dot"></span>Diploma CSE</div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="pill-row reveal">
+      <div class="pill-card hover-target"><div class="pc-icon">💻</div><h4>Software Dev</h4><p>C / C++ / OOP</p></div>
+      <div class="pill-card hover-target"><div class="pc-icon">🌐</div><h4>Web Dev</h4><p>HTML / CSS</p></div>
+      <div class="pill-card hover-target"><div class="pc-icon">☁️</div><h4>Cloud</h4><p>AWS Essentials</p></div>
+      <div class="pill-card hover-target"><div class="pc-icon">🎨</div><h4>Design</h4><p>Graphic Design</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="container">
+
+  <section id="about">
+    <div class="section-head reveal"><span class="eyebrow">01 · Who I am</span><h2>About Me</h2></div>
+    <div class="about reveal">
+      <div>
+        <p>I'm <strong>Ashish Kumar</strong>, currently pursuing a Diploma in Computer
+          Science Engineering at Galgotias University (2025–2028). I have a solid foundation
+          in programming, web development, and analytical problem-solving, built through
+          hands-on projects and industry certifications.</p>
+        <p>I'm applying for an internship with the <strong>Inamingos Foundation</strong>
+          because I want to put what I've learned to work on something real — while
+          continuing to sharpen my skills alongside people I can learn from.</p>
+      </div>
+      <div class="about-card">
+        <h3>Quick Facts</h3>
+        <ul>
+          <li><span>Education</span><span>Galgotias University</span></li>
+          <li><span>Program</span><span>Diploma, CSE</span></li>
+          <li><span>Duration</span><span>2025 – 2028</span></li>
+          <li><span>CGPA</span><span>7.75</span></li>
+          <li><span>Location</span><span>Greater Noida, UP</span></li>
+          <li><span>Phone</span><span>+91 6203960392</span></li>
+          <li><span>Email</span><span>iamashish022007@gmail.com</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="section-head reveal"><span class="eyebrow">02 · What I work with</span><h2>Skills</h2></div>
+    <div class="skills-grid reveal">
+      <div class="skill-card"><div class="skill-top"><span class="skill-name">C / C++</span><span class="skill-pct mono">80%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-fill="80%"></div></div></div>
+      <div class="skill-card"><div class="skill-top"><span class="skill-name">HTML / CSS</span><span class="skill-pct mono">82%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-fill="82%"></div></div></div>
+      <div class="skill-card"><div class="skill-top"><span class="skill-name">OOP &amp; Fundamentals</span><span class="skill-pct mono">75%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-fill="75%"></div></div></div>
+      <div class="skill-card"><div class="skill-top"><span class="skill-name">AWS Cloud</span><span class="skill-pct mono">65%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-fill="65%"></div></div></div>
+      <div class="skill-card"><div class="skill-top"><span class="skill-name">Graphic Design</span><span class="skill-pct mono">68%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-fill="68%"></div></div></div>
+      <div class="skill-card"><div class="skill-top"><span class="skill-name">Problem Solving</span><span class="skill-pct mono">85%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-fill="85%"></div></div></div>
+    </div>
+    <div class="tools-row reveal">
+      <span class="tool-tag">C</span><span class="tool-tag">C++</span><span class="tool-tag">HTML</span>
+      <span class="tool-tag">CSS</span><span class="tool-tag">AWS</span><span class="tool-tag">Copilot / AI Tools</span>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="section-head reveal"><span class="eyebrow">03 · Recent work</span><h2>Projects</h2></div>
+    <div class="projects-grid reveal">
+      <div class="project-card hover-target">
+        <span class="project-tag-chip">Featured</span>
+        <h3>Student Management System</h3>
+        <p>An application to manage student records end to end, built as a core CS project.</p>
+        <ul>
+          <li>Full CRUD operations for student records</li>
+          <li>Responsive interface designed with HTML and CSS</li>
+          <li>Core logic implemented in C/C++ for efficient data handling</li>
+          <li>Handled the graphic design for the interface</li>
+        </ul>
+        <div class="project-tags"><span>C</span><span>C++</span><span>HTML</span><span>CSS</span></div>
+      </div>
+      <div class="project-card hover-target" style="display:flex; flex-direction:column; justify-content:center;">
+        <span class="project-tag-chip" style="background:var(--bg-soft); color:var(--muted);">Coming soon</span>
+        <h3 style="margin-top:14px;">Your Next Project</h3>
+        <p>This spot is ready — add your next build here as soon as it's done.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="certificates">
+    <div class="section-head reveal"><span class="eyebrow">04 · Proof of work</span><h2>Certificates &amp; Achievements</h2></div>
+    <div class="cert-grid reveal">
+      <div class="cert-card hover-target"><div class="cert-icon">🏆</div><p><strong>1st Position — Drone Soccer, TechXpo'26</strong><br>Demonstrated teamwork, innovation, and technical expertise.</p></div>
+      <div class="cert-card hover-target"><div class="cert-icon">⚙️</div><p><strong>Bajaj Manufacturing Systems (BMS) Certification</strong><br>Insights into industrial processes and system optimization.</p></div>
+      <div class="cert-card hover-target"><div class="cert-icon">🌐</div><p><strong>Web Design &amp; Development — Skill India (NSDC)</strong><br>Strong front-end and web development fundamentals.</p></div>
+      <div class="cert-card hover-target"><div class="cert-icon">☁️</div><p><strong>AWS Cloud Essentials Certification</strong><br>Amazon Web Services Training &amp; Certification.</p></div>
+      <div class="cert-card hover-target"><div class="cert-icon">🤖</div><p><strong>Copilot Foundations — Microsoft &amp; Simplilearn</strong><br>Focused on AI-powered productivity tools.</p></div>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="section-head reveal"><span class="eyebrow">05 · Background</span><h2>Education</h2></div>
+    <div class="timeline reveal">
+      <div class="tl-item"><span class="tl-date mono">2025 — 2028</span><h3>Diploma in Computer Science Engineering</h3><p>Galgotias University · CGPA 7.75</p></div>
+      <div class="tl-item"><span class="tl-date mono">2025</span><h3>Secondary Education (CBSE)</h3><p>Rajhans Public School · 60%</p></div>
+    </div>
+  </section>
+
+  <section id="contact" class="reveal">
+    <div class="contact">
+      <span class="eyebrow">Let's talk</span>
+      <h2>Open to the Inamingos Foundation internship</h2>
+      <p>I'd welcome the chance to talk through my work and how I could contribute to the team. Reach out any time.</p>
+      <div class="contact-links">
+        <a href="mailto:iamashish022007@gmail.com" class="btn btn-primary hover-target">Email Me</a>
+        <a href="tel:+916203960392" class="btn btn-outline hover-target">Call</a>
+        <a href="https://www.linkedin.com/in/ashish-kumar-389b3a367" class="btn btn-outline hover-target" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<footer>© 2026 Ashish Kumar — built for the Inamingos Foundation application</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
